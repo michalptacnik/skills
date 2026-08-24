@@ -1,0 +1,12 @@
+.DS_Store
+.anonymizer.pid
+.proofreader.pid
+.venv/
+__pycache__/
+*.pyc
+outputs/
+anonymizer.log
+proofreader.log
+.bootstrap/
+node_modules/
+test_batch/
