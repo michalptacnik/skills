@@ -1,0 +1,12 @@
+{
+  "name": "michalptacnik",
+  "description": "Obecné skilly pro Claude Code.",
+  "owner": { "name": "michalptacnik" },
+  "plugins": [
+    {
+      "name": "skills",
+      "source": "./",
+      "description": "Všechny skilly z tohoto repozitáře."
+    }
+  ]
+}
