@@ -1,6 +1,8 @@
 {
   "name": "skills",
-  "version": "0.2.1",
-  "description": "Obecné skilly pro Claude Code, použitelné v jakémkoli projektu.",
-  "author": { "name": "michalptacnik" }
+  "version": "0.3.0",
+  "description": "Obecné skilly pro Claude Code: čitelný kód, psaní, právní kontrola a kognitivní práce.",
+  "author": {
+    "name": "michalptacnik"
+  }
 }

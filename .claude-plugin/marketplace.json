@@ -1,7 +1,9 @@
 {
   "name": "michalptacnik",
-  "description": "Obecné skilly pro Claude Code.",
-  "owner": { "name": "michalptacnik" },
+  "description": "Praktické skilly pro Claude Code.",
+  "owner": {
+    "name": "michalptacnik"
+  },
   "plugins": [
     {
       "name": "skills",
