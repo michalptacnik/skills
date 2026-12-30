@@ -88,6 +88,8 @@ not drawn in the tree.
 - Do not add layers, classes, options or patterns the drawing does not need. Three plain lines
   are easier to read than a clever abstraction. A short function that is already clear stays.
 - Keep everything others rely on (step 1) unchanged.
+- Before retyping a line, look for characters you cannot see, such as non-breaking spaces. Write
+  them out (`\u00a0`) with a comment, so that the next person does not lose them either.
 
 If the code shows that the drawing was wrong, correct the drawing first, then the code.
 
@@ -141,6 +143,10 @@ Compare against the baseline from step 1:
    that, find out why and fix it.
 5. **Scheme:** walk through the README box by box. Each box has its function, each function
    outside the shared helpers has its box, and names and order agree.
+
+Before trusting a comparison, compare the old version with itself. Whatever differs there (times,
+random ids, half-loaded pictures) is noise; remove it from the capture or know how big it is.
+Then explain every other difference. Do not wave one through because it looks harmless.
 
 If the source is compiled or downloaded at run time (JSX in the browser, big scripts), its length
 itself costs time. Measure the whole load, not just the functions.
