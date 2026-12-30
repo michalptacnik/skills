@@ -4,7 +4,7 @@ Obecné skilly pro Claude Code. Nejsou vázané na žádný projekt ani programo
 
 | Skill | Co dělá |
 |---|---|
-| [humanize-code](skills/humanize-code/SKILL.md) | Přepíše kód tak, aby se dal číst shora dolů. Nejdřív nakreslí logický strom do README, podle něj kód refaktoruje a okomentuje a nakonec ověří, že funguje stejně a stejně rychle. |
+| [humanize-code](skills/humanize-code/SKILL.md) | Přepíše kód tak, aby se dal číst shora dolů. Nejdřív nakreslí logický strom do README, podle něj kód refaktoruje a okomentuje, ověří, že funguje stejně a stejně rychle, a nakonec přidá okomentované unit testy ve zvláštním pull requestu a obojí sloučí. |
 
 ## Instalace
 

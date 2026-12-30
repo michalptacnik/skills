@@ -1,6 +1,6 @@
 ---
 name: humanize-code
-description: Refactor existing code so a person can follow it from top to bottom, the way programmers worked when they designed on paper first. Reads the code, draws the program's logic tree in the README, annotates it, refactors to match the tree, comments the code generously (what, why, purpose), then proves that behaviour and performance have not changed. Use when the user asks to humanize code, make code readable, logical or well commented, clean up messy or AI-generated code, or document a program's structure. Czech triggers - "humanize code", "zlidšti kód", "udělej ten kód čitelný", "okomentuj a zrefaktoruj", "ať to vypadá jako od programátora".
+description: Refactor existing code so a person can follow it from top to bottom, the way programmers worked when they designed on paper first. Reads the code, draws the program's logic tree in the README, annotates it, refactors to match the tree, comments the code generously (what, why, purpose), proves that behaviour and performance have not changed, then adds commented unit tests in their own pull request and merges. Use when the user asks to humanize code, make code readable, logical or well commented, clean up messy or AI-generated code, or document a program's structure. Czech triggers - "humanize code", "zlidšti kód", "udělej ten kód čitelný", "okomentuj a zrefaktoruj", "ať to vypadá jako od programátora".
 ---
 
 # Humanize code
@@ -13,7 +13,7 @@ split it into a few smaller boxes, split those again, and stopped when each box 
 enough to write down. The code was then a transcript of the drawing. Work the same way: the
 README holds the drawing, and the code follows it box for box.
 
-Do the six steps in order. Each one depends on the one before it.
+Do the eight steps in order. Each one depends on the one before it.
 
 **Scope:** the files the user named. If they named none, use the program's own source code and
 leave out generated files, vendored code, lock files and data. If the program is too large for
@@ -142,8 +142,42 @@ Compare against the baseline from step 1:
 5. **Scheme:** walk through the README box by box. Each box has its function, each function
    outside the shared helpers has its box, and names and order agree.
 
-If the project has no tests, add a few only when it already has a place for them or the user
-agrees. Otherwise keep the comparison script out of the repository and describe it in the report.
+If the source is compiled or downloaded at run time (JSX in the browser, big scripts), its length
+itself costs time. Measure the whole load, not just the functions.
+
+Keep the comparison script out of the repository and describe it in the report. It compares old
+with new, so it is worthless once the old version is gone. The lasting tests come next.
+
+## 7. Write the unit tests
+
+Now that every box is a separate function, each can be tested alone. Be thorough, like a
+programmer who does not trust their own code. Read `references/unit-tests.md` for what to cover,
+how to comment tests and what the README says about them.
+
+- Every function with logic gets tests. Functions that only display or pass data on do not need
+  their own; one test that the whole thing runs is enough for those.
+- Use the project's test framework. If it has none, use the one built into the language
+  (`unittest`, `node --test`, `go test`, …) so that nothing new has to be installed.
+- **Prove that each test can fail:** break the code it covers, see the test go red, restore it.
+- If CI does not run the tests, add them to it. A test nobody runs is only decoration.
+- The tests describe today's behaviour. If one shows a bug, report it as in step 4; do not
+  write a test that quietly declares the bug correct.
+
+## 8. Pull requests and merge
+
+Make two pull requests, so that each can be read for what it is:
+
+1. **Refactor:** README scheme, code and comments. The description says what was compared.
+2. **Unit tests:** tests, the README section about them and the CI change. Nothing else. Start
+   it from the refactor, and keep any change to the code itself out of it.
+
+Read your own diff once more, as a stranger would, before opening each one. Then merge the
+refactor first and the tests second, each only when its checks are green and it has no
+conflicts. After the merge, run the tests once more on the main branch.
+
+Do not merge if the user asked you not to, if the repository requires a review you cannot give,
+or if someone else has changed the same code meanwhile; say what it is waiting for. If merging
+deploys the project, tell the user, and check afterwards that the live version works.
 
 ## Report
 
@@ -151,5 +185,7 @@ Tell the user briefly:
 
 - what is different in the structure and why
 - what was compared and the result, with old and new run time and memory
+- how many unit tests there are, what they cover and how to run them
+- both pull requests and whether they are merged
 - what could not be tested, stated plainly
 - bugs found and left alone, with file and line in the new version
