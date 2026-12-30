@@ -11,7 +11,7 @@ Obecné skilly pro Claude Code. Nejsou vázané na žádný projekt ani programo
 V Claude Code:
 
 ```
-/plugin marketplace add michalptacnik/proofreader
+/plugin marketplace add michalptacnik/skills
 ```
 
 ```
