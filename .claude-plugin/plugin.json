@@ -1,6 +1,6 @@
 {
   "name": "skills",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Obecné skilly pro Claude Code: čitelný kód, psaní, právní kontrola a kognitivní práce.",
   "author": {
     "name": "michalptacnik"

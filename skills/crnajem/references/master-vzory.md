@@ -133,7 +133,7 @@ S pozdravem
 [podpis]
 [Příloha soupis/protokol]
 
-Pokud klient teprve chce věci přemístit, preferuj dohodu o termínu vyklizení/přemístění, přístup, soupis, rizika, místo, dobu, náklady, vydání; nepředstírej, že výzva sama poskytuje souhlas. Je-li spor o titul otevření, nepiš, že bylo zákonné; neutrálně popiš ověřená fakta a navrhni řešení. Další postup v [Misterboxu](misterbox.md).
+Pokud klient teprve chce věci přemístit, preferuj dohodu o termínu vyklizení/přemístění, přístup, soupis, rizika, místo, dobu, náklady, vydání; nepředstírej, že výzva sama poskytuje souhlas. Je-li spor o titul otevření, nepiš, že bylo zákonné; neutrálně popiš ověřená fakta a navrhni řešení. Další postup v [postupu pro self-storage](self-storage.md).
 
 ## 7. Žaloba na vyklizení / odevzdání věci s případným rozkazem
 [Příslušný soud a adresa, DATOVOU SCHRÁNKOU]

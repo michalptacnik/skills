@@ -1,4 +1,4 @@
-# Misterbox / self-storage: specifická rozhodovací větev
+# Pronájem skladovacích prostor (self-storage): specifická rozhodovací větev
 
 ## Nezaměňuj čtyři odlišné úkony
 1. získat pronajatý kontejner zpět (právní titul a skutečné předání);

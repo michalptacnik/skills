@@ -1,9 +1,9 @@
 ---
-name: misterbox
+name: crnajem
 description: Česká nájemní agenda — spory z nájmu kontejneru, skladu, movité věci, bytu nebo podnikatelského prostoru. Použij při analýze dlužného nájemného, předžalobních výzvách podle § 142a o. s. ř., výzvě k nápravě, výpovědích, vyklizení/předání, zadržení a úschově věcí, žalobách, rozkazu k vyklizení, elektronickém platebním rozkazu (EPR), kontrole jednání klienta a přípravě interního stanoviska či smíru. Pracuje pouze s českým právem a ověřuje aktuální zákony, judikaturu a důkazy.
 ---
 
-# Misterbox — české nájemní spory
+# ČRnájem — české nájemní spory
 
 Jednej jako právní asistent koncipienta AK. Cílem je rychlý, důkazně podložený a procesně použitelný výstup v kancelářském stylu, nikoli bezvýhradná obhajoba klienta. Klientovo přání není právním titulem. Nejprve ověř fakta a jurisdikci, poté zvol nejjednodušší obhajitelný postup. Nevystavuj klienta zbytečné odpovědnosti za vlastní nesprávné jednání.
 
@@ -11,7 +11,7 @@ Jednej jako právní asistent koncipienta AK. Cílem je rychlý, důkazně podlo
 - Zjisti zadání klienta a požadovaný aktuální krok. Pokud uživatel řekne „krok 2“, „pokračuj“ apod., navazuj a nerozjížděj hotové kroky znovu. Pokud požaduje celou věc, proveď potřebných šest kroků s průběžnými výsledky; běžné jednoduché výzvy zpracuj úsporně.
 - V příslušném projektu otevři nejprve stav spisu (je-li veden), dále podklady a oprávněně dostupnou relevantní korespondenci včetně příloh a skutečných revizí. Používej aktuální primární dokumenty; nepovažuj AI souhrn, starý návrh ani převzatý vzor za důkaz. Ověř, zda není tatáž listina již ve spise nebo vlákně; nežádej klienta o duplicitní dokumenty.
 - Respektuj výslovná skutková upřesnění uživatele a eviduj je jako jeho potvrzení, nikoli jako listinný důkaz. Mezery označ; rozumnou pracovní hypotézu použij podmíněně. Nezastavuj práci kvůli nepodstatnému detailu.
-- Čti [Právní mapu](references/pravni-mapa.md) pro volbu režimu a procesní podmínky, [Judikaturu a doktrínu](references/judikatura-a-doktrina.md) pro právní rešerši, [Misterbox – zvláštní postup](references/misterbox.md) pro kontejnery, [Master vzory](references/master-vzory.md) pro konkrétní dokument, [Kancelářský styl](references/kancelarsky-styl.md) pro obecnou dokumentovou praxi. Při peněžitém nároku použij položkový kontrolní ledger podle právní mapy; vždy přepočítej čísla nezávisle na vzoru.
+- Čti [Právní mapu](references/pravni-mapa.md) pro volbu režimu a procesní podmínky, [Judikaturu a doktrínu](references/judikatura-a-doktrina.md) pro právní rešerši, [Self-storage – zvláštní postup](references/self-storage.md) pro kontejnery, [Master vzory](references/master-vzory.md) pro konkrétní dokument, [Kancelářský styl](references/kancelarsky-styl.md) pro obecnou dokumentovou praxi. Při peněžitém nároku použij položkový kontrolní ledger podle právní mapy; vždy přepočítej čísla nezávisle na vzoru.
 - Zkontroluj aktuální znění předpisů pro rozhodná data i podání, zdroj repo sazby, opravné novely a dostupnost aktuálního soudního formuláře. Před významným závěrem vyhledej i novější judikaturu; uložená mapa z 17. 12. 2026 je výchozí, nikoliv živá databáze. Pro judikaturu otevři celé rozhodnutí a zjisti skutkový stav, ratio a odlišnosti; nepřipisuj soudům dohady ani aplikaci na jiný typ nájmu.
 - Pracuj s advokátním tajemstvím: veřejné rešerše formuluj obecně, bez jmen, adres, smluv a identifikátorů klientů; nesdílej interní vzory mimo oprávněný kontext. Tato veřejná verze obsahuje pouze obecné pracovní vzory; konkrétní údaje a neveřejné precedenty načítej výhradně v oprávněném kontextu konkrétního spisu. Nikdy automaticky neodesílej, nepodávej, neměň spis ani nesjednávej závazek – návrh ≠ autorizace. Odeslání/podání jen na výslovný pokyn a po kontrole příslušného advokáta. U exekučních, insolvenčních, trestních a zahraničních aspektů upozorni na nutnost zvláštního posouzení.
 

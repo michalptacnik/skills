@@ -11,7 +11,7 @@ Sbírka praktických skillů pro Claude Code: čitelný kód, psaní, redakční
 | [saint-exupery](skills/saint-exupery/SKILL.md) | Text je zbytečně dlouhý, opakuje se nebo má nepřesné formulace. | Co nejúspornější úplný text, který neztratil podstatný význam, a stručný přehled změn. |
 | [literary-submission-doctor](skills/literary-submission-doctor/SKILL.md) | Připravuješ rukopis, query letter, synopsi nebo podklady pro nakladatele a literární agenty. | Kritiku rizik odmítnutí, kontrolu požadavků a konkrétní plán úprav. |
 | [harsh-legal-critic](skills/harsh-legal-critic/SKILL.md) | Potřebuješ přísně zkontrolovat smlouvu, stanovisko, podání nebo právní strategii před předáním. | Závažné vady a protiargumenty podle priority, konkrétní opravy a verdikt o připravenosti dokumentu. |
-| [misterbox](skills/misterbox/SKILL.md) | Řešíš český nájemní spor: dluh, skončení nájmu, vyklizení nebo zadržení věcí. | Šestikrokový postup od důkazů a časové osy přes právní analýzu až k použitelnému návrhu dokumentu. |
+| [crnajem](skills/crnajem/SKILL.md) | Řešíš český nájemní spor: dluh, skončení nájmu, vyklizení nebo zadržení věcí. | Šestikrokový postup od důkazů a časové osy přes právní analýzu až k použitelnému návrhu dokumentu. |
 | [cognitive-control-dispatcher](skills/cognitive-control-dispatcher/SKILL.md) | Potřebuješ vyřešit blokaci v projektu, rozhodnout, učit se nebo navázat po přerušení. | Jeden aktuální kognitivní cíl, nejdůležitější nejistotu, konkrétní další krok a úsporný záznam stavu. |
 
 ## Instalace
@@ -72,7 +72,7 @@ SPUŠTĚNÍ SKILLU
 - Podrobné metodiky jsou v `references/`; asistent načítá jen ty, které v daném kroku potřebuje.
 - Práce s e-mailem, kalendářem, dokumenty nebo spisem předpokládá dostupné a oprávněně použitelné nástroje. Bez nich se skill přizpůsobí dostupným podkladům a přizná meze ověření.
 - Právní skilly nenahrazují kontrolu advokáta. U časově citlivých předpisů, judikatury a podmínek literárních agentů je nutné ověřit aktuální původní zdroje.
-- Veřejná verze `misterbox` obsahuje zobecněnou nájemní metodiku a pracovní vzory, nikoli soukromé spisy, klientské údaje nebo identifikátory interních precedentů. Položkový ledger má popsaný formát; volitelný původní kontrolní skript zde není součástí balíčku.
+- Veřejná verze `crnajem` obsahuje zobecněnou nájemní metodiku a pracovní vzory, nikoli soukromé spisy, klientské údaje nebo identifikátory interních precedentů. Položkový ledger má popsaný formát; volitelný původní kontrolní skript zde není součástí balíčku.
 
 ## Struktura souborů
 
@@ -87,7 +87,7 @@ SPUŠTĚNÍ SKILLU
 │   ├── harsh-legal-critic/
 │   ├── humanize-code/
 │   ├── literary-submission-doctor/
-│   ├── misterbox/
+│   ├── crnajem/
 │   └── saint-exupery/
 └── README.md
 ```
