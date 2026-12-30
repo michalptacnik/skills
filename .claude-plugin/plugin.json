@@ -1,0 +1,6 @@
+{
+  "name": "skills",
+  "version": "0.1.0",
+  "description": "Obecné skilly pro Claude Code, použitelné v jakémkoli projektu.",
+  "author": { "name": "michalptacnik" }
+}

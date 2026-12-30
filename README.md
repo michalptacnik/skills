@@ -1,44 +1,35 @@
-# Local Proofreader
+# Skills
 
-Lokální macOS korektor textů a dokumentů přes Ollamu.
+Obecné skilly pro Claude Code. Nejsou vázané na žádný projekt ani programovací jazyk.
 
-Spuštění jedním klikem:
+| Skill | Co dělá |
+|---|---|
+| [humanize-code](skills/humanize-code/SKILL.md) | Přepíše kód tak, aby se dal číst shora dolů. Nejdřív nakreslí logický strom do README, podle něj kód refaktoruje a okomentuje a nakonec ověří, že funguje stejně a stejně rychle. |
 
-- `Proofreader.app`
+## Instalace
 
-## Co umí
+V Claude Code:
 
-- kontrola vloženého textu
-- kontrola `txt`, `docx`, `pdf` a obrázků
-- OCR pro skenované PDF a obrázky
-- lokální korektura přes Ollamu
-- výstup:
-  - `VŠE OK`
-  - nebo opravený text připravený ke copy-paste
-
-## První spuštění
-
-Bootstrap automaticky:
-
-- vytvoří `.venv`
-- doinstaluje Python závislosti
-- doinstaluje Node závislosti pro OCR
-- pokud chybí Ollama, stáhne `Ollama.dmg`
-- najde už existující použitelný lokální model; výchozí `qwen2.5:7b-instruct` stáhne jen pokud žádný není
-- uloží výběr společně s Anonymiserem do `~/Library/Application Support/LocalOllamaTools/model.json`
-
-## Mac spuštění
-
-1. Otevři složku projektu.
-2. Dvojklik na `Proofreader.app`.
-3. Aplikace spustí lokální web na `http://127.0.0.1:8766`.
-
-Alternativa:
-
-- `./run_gui.sh`
-
-## Smoke test
-
-```bash
-PROOFREADER_NO_DIALOGS=1 PROOFREADER_SKIP_BROWSER=1 ./scripts/smoke_test.sh
 ```
+/plugin marketplace add michalptacnik/proofreader
+```
+
+```
+/plugin install skills@michalptacnik
+```
+
+## Použití
+
+Stačí o to požádat, třeba „udělej ten kód čitelný“, nebo skill zavolat přímo:
+
+```
+/skills:humanize-code src/main.py
+```
+
+## Jak přidat další skill
+
+1. Vytvoř složku `skills/<nazev-skillu>/` a v ní `SKILL.md`.
+2. Na začátek `SKILL.md` napiš `name` (stejný jako složka) a `description`. Podle popisu Claude pozná, kdy skill použít.
+3. Delší podklady dej do `skills/<nazev-skillu>/references/`.
+4. Přidej řádek do tabulky nahoře a zvyš `version` v `.claude-plugin/plugin.json`.
+5. Zkontroluj to příkazem `claude plugin validate .`.
