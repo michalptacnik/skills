@@ -40,13 +40,19 @@ to compare it with. In a temporary directory outside the repository, save:
 If the program needs a network, secrets or a database, replace those at the edge with a small
 fake and run the real logic against it. Never test against production.
 
+**Check the baseline itself.** Read the saved outputs and confirm each run reached the path it
+was meant to test; if a broken fake makes everything fail, old and new will match for the wrong
+reason. Run the original twice and note what differs by itself (times, random values), so it is
+not mistaken for a change later.
+
 ## 2. Draw the scheme in the README
 
 Read `references/readme-scheme.md` for the format and a worked example. Add a "How the program
 works" section to the project's existing README and leave its other sections alone. Create a
 README only if there is none.
 
-Draw the program as it *should* be, using the same behaviour. Good boxes:
+Draw a better structure for the *same* behaviour. The README must be true: if the program has a
+bug, do not draw the behaviour it was meant to have. Good boxes:
 
 - each box does one job, and you can name it with a verb and a noun ("Download photos")
 - a box splits into about two to six smaller ones; more means a level is missing
@@ -69,8 +75,10 @@ that is cheap.
 
 ## 4. Refactor to match the scheme
 
-Transcribe the drawing. One box becomes one function with the same name, in the same order, so
-a reader can hold the README beside the file and follow both.
+Transcribe the drawing, in the same order, so a reader can hold the README beside the file and
+follow both. A box normally becomes one function named after it; a box with two distinct parts
+may have two. Small helpers used by several boxes go into one "Shared helpers" section and are
+not drawn in the tree.
 
 - Work in small moves and run the checks after each one.
 - The main function should read like the top level of the drawing.
@@ -85,6 +93,8 @@ If the code shows that the drawing was wrong, correct the drawing first, then th
 
 **Bugs you find:** a refactor must not change behaviour quietly. Keep the behaviour, and report
 the bug with its file and line. Fix it only if the user asked for fixes, as a separate change.
+If the bug would surprise a reader, a comment may state what the code really does. Removing
+unused code is fine; if that changes even an unlikely case, say so in the report.
 
 ## 5. Write the comments
 
@@ -120,15 +130,17 @@ the ones that are not. Do not write comments about the refactoring itself ("move
 
 ## 6. Test that it still works
 
+Run this on the final code, after the comments are in, because small edits slip in with them.
 Compare against the baseline from step 1:
 
 1. **Tests:** the existing tests give the same result as before. Never weaken a test to pass.
 2. **Outputs:** the same inputs give identical outputs. Use `diff` or `cmp`, not your eyes.
 3. **Edges:** error paths and empty input behave as before, including messages and exit codes.
-4. **Performance:** measure old and new the same way, on the same machine, alternating runs.
-   A difference within the noise is fine. If it is slower beyond that, find out why and fix it.
-5. **Scheme:** walk through the README box by box. Each box has its function, each function of
-   any weight has its box, and names and order agree.
+4. **Performance:** measure run time and peak memory of old and new the same way, on the same
+   machine, alternating runs. A difference within the noise is fine. If it is worse beyond
+   that, find out why and fix it.
+5. **Scheme:** walk through the README box by box. Each box has its function, each function
+   outside the shared helpers has its box, and names and order agree.
 
 If the project has no tests, add a few only when it already has a place for them or the user
 agrees. Otherwise keep the comparison script out of the repository and describe it in the report.
@@ -138,6 +150,6 @@ agrees. Otherwise keep the comparison script out of the repository and describe 
 Tell the user briefly:
 
 - what is different in the structure and why
-- what was compared and the result, with old and new run times
+- what was compared and the result, with old and new run time and memory
 - what could not be tested, stated plainly
-- bugs found and left alone, with file and line
+- bugs found and left alone, with file and line in the new version

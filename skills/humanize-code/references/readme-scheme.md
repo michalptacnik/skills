@@ -1,5 +1,9 @@
 # The scheme in the README
 
+Put the section after the introduction and usage, before deployment and other reference
+material. If the repository holds several programs, give each its own section and put the file
+name in the heading: "How the program works: `import.py`".
+
 The section has four parts, in this order. Drop a part that would be empty.
 
 1. **One sentence**: what the program does, for whom.
